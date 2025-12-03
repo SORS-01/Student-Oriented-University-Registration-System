@@ -1,0 +1,116 @@
+/* ========== GENERAL SECTION ========== */
+.Login_Section {
+  /* ✅ Use React import instead of relative file path */
+  background-image: url('../Images/Login\ Page\ Background\ Texture.png');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  margin-top: 0;
+  width: 100vw;
+}
+
+/* Layout */
+.ImagesPanel {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ImagesPanel img {
+  margin-top: -40px;
+  padding-left: 60px;
+  width: 80%;
+  margin-top: 50px;
+}
+
+.FormPanel {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ========== FORM CONTAINER ========== */
+.FormContainer {
+  padding-right: 100px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.LoginImageContainer {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  margin-bottom: 5px;
+}
+
+.LoginImageContainer img {
+  width: 55%;
+}
+
+/* ========== INPUT FIELDS ========== */
+.UsernameContainer,
+.PasswordContainer {
+  padding-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.UsernameContainer div,
+.PasswordContainer div {
+  background-color: white;
+  border-radius: 10px;
+  display: flex;
+  padding: 7px;
+  align-items: center;
+}
+
+.UsernameContainer input,
+.PasswordContainer input {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  width: 240px;
+  outline: none;
+  font-size: 17px;
+  background-color: white;
+  color: #444;
+}
+
+/* ========== LINKS AND BUTTONS ========== */
+.ForgetPasswordContainer {
+  padding-top: 10px;
+  text-align: right;
+  margin-right: 40px;
+}
+
+.ForgetPasswordContainer a {
+  text-decoration: none;
+  color: black;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+}
+
+.SubmitContainer {
+  padding-top: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+.SubmitContainer input {
+  border: none;
+  border-radius: 5px;
+  padding: 10px 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  color: white;
+  background-color: #282825;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.SubmitContainer input:hover {
+  background-color: #444;
+}
